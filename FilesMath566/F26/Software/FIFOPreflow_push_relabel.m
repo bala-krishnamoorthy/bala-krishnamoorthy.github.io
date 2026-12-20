@@ -15,7 +15,7 @@ if ~isempty(ADMIS{i})          %push phase
    e(j)=e(j)+delta;
    X(k)=X(k)+sign(arc)*delta;
    
-   if delta==resid && arc > 0  %saturating push
+   if delta==resid % saturating push
       ADMIS{i}=setdiff(ADMIS{i}, arc);    %delete the first element takes O(1)
       posT(k)=0;
       posH(k)=0;

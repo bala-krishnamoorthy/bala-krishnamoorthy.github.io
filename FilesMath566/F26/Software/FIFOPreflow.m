@@ -41,7 +41,7 @@ end %while
 
 fprintf(1,'\n\n Final results:\n\n');
 iter
-disp('X = ');
+disp('nonzeros of X = ');
 disp([T(find(X > 0)) H(find(X>0)) X(find(X>0))]);
 value=sum(X(A{s}))-sum(X(AI{s}))
 
